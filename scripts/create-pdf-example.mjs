@@ -1,0 +1,26 @@
+/** Reproduce a PDF-redaction example from the supplied fictional test fixture. */
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import assert from 'node:assert/strict';
+const root=new URL('../',import.meta.url);
+globalThis.window={};
+await import(new URL('dist/pdf-redactor.js',root).href);
+const redact=await window.securePdfRedactorReady;
+const source=fs.readFileSync(new URL('tests/fixtures/redaction-fixture.pdf',root));
+const pageState={pdfViewport:{convertToPdfPoint:(x,y)=>[x,842-y]}};
+const output=await redact(source,[pageState],[{selected:true,page:pageState,x:49,y:67,w:190,h:17}]);
+const mupdf=await import(new URL('dist/vendor/mupdf/mupdf.js',root).href);
+const doc=mupdf.Document.openDocument(output,'application/pdf');
+const page=doc.loadPage(0);
+const structured=page.toStructuredText();
+const text=structured.asText();
+assert(!text.includes('person@example.test'));
+assert(text.includes('PUBLIC retain this sentence'));
+assert(!String(doc.getMetaData('info:Author')).includes('Sensitive test author'));
+structured.destroy();
+page.destroy();
+doc.destroy();
+const target=new URL('docs/results/fictional-pdf-redacted.pdf',root);
+fs.writeFileSync(target,output);
+console.log('PASS: saved verified fictional example at '+path.basename(fileURLToPath(target)));

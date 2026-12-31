@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "minimal-baseline",
+    "documents": 34,
+    "goldSpans": 40,
+    "tp": 8,
+    "fp": 0,
+    "fn": 32,
+    "precision": 1,
+    "recall": 0.2,
+    "f1": 0.33333333333333337,
+    "documentsWithLiteralLeak": 26,
+    "blockedDocuments": 0,
+    "leakingButNotBlocked": null
+  },
+  {
+    "mode": "balanced",
+    "documents": 34,
+    "goldSpans": 40,
+    "tp": 30,
+    "fp": 0,
+    "fn": 10,
+    "precision": 1,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "documentsWithLiteralLeak": 9,
+    "blockedDocuments": 5,
+    "leakingButNotBlocked": 4
+  },
+  {
+    "mode": "strict",
+    "documents": 34,
+    "goldSpans": 40,
+    "tp": 36,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1,
+    "recall": 0.9,
+    "f1": 0.9473684210526316,
+    "documentsWithLiteralLeak": 4,
+    "blockedDocuments": 0,
+    "leakingButNotBlocked": 4
+  }
+]

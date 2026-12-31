@@ -1,0 +1,6 @@
+PASS: Document Studio initial screen rendered.
+Gateway fictional example: CHECKED · REVIEW CONTEXT
+PASS: protection, exact restoration and non-restorable credential verified on fictional sample.
+PASS: encrypted vault download: private-mapping-vault.json
+Mobile width check: {"viewport":390,"scroll":390}
+PASS: no page JavaScript errors. External document/OCR CDN requests intentionally blocked.

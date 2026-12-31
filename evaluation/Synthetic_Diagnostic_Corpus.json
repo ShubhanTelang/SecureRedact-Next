@@ -1,0 +1,517 @@
+[
+  {
+    "id": "E01",
+    "group": "email",
+    "text": "Contact aarav@example.test for the report.",
+    "gold": [
+      {
+        "start": 8,
+        "end": 26,
+        "type": "EMAIL",
+        "value": "aarav@example.test"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E02",
+    "group": "email",
+    "text": "Email user+lab@example.org twice: user+lab@example.org.",
+    "gold": [
+      {
+        "start": 6,
+        "end": 26,
+        "type": "EMAIL",
+        "value": "user+lab@example.org"
+      },
+      {
+        "start": 34,
+        "end": 54,
+        "type": "EMAIL",
+        "value": "user+lab@example.org"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E03",
+    "group": "phone",
+    "text": "Call 9876543210 tomorrow.",
+    "gold": [
+      {
+        "start": 5,
+        "end": 15,
+        "type": "PHONE",
+        "value": "9876543210"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E04",
+    "group": "phone",
+    "text": "Phone: +91 98765 43210",
+    "gold": [
+      {
+        "start": 7,
+        "end": 22,
+        "type": "PHONE",
+        "value": "+91 98765 43210"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E05",
+    "group": "phone",
+    "text": "Call ९८७६५४३२१०",
+    "gold": [
+      {
+        "start": 5,
+        "end": 15,
+        "type": "PHONE",
+        "value": "९८७६५४३२१०"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E06",
+    "group": "id",
+    "text": "PAN: ABCDE1234F",
+    "gold": [
+      {
+        "start": 5,
+        "end": 15,
+        "type": "PAN",
+        "value": "ABCDE1234F"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E07",
+    "group": "id",
+    "text": "Aadhaar: 1234 5678 9012",
+    "gold": [
+      {
+        "start": 9,
+        "end": 23,
+        "type": "AADHAAR",
+        "value": "1234 5678 9012"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E08",
+    "group": "id",
+    "text": "ID: १२३४ ५६७८ ९०१२",
+    "gold": [
+      {
+        "start": 4,
+        "end": 18,
+        "type": "AADHAAR",
+        "value": "१२३४ ५६७८ ९०१२"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E09",
+    "group": "id",
+    "text": "Account: 1234567890123456",
+    "gold": [
+      {
+        "start": 9,
+        "end": 25,
+        "type": "ACCOUNT",
+        "value": "1234567890123456"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E10",
+    "group": "id",
+    "text": "Patient ID: PT-49281",
+    "gold": [
+      {
+        "start": 12,
+        "end": 20,
+        "type": "ACCOUNT",
+        "value": "PT-49281"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E11",
+    "group": "id",
+    "text": "Employee ID: EMP-00821",
+    "gold": [
+      {
+        "start": 13,
+        "end": 22,
+        "type": "ACCOUNT",
+        "value": "EMP-00821"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E12",
+    "group": "id",
+    "text": "Pay fictional@ybl",
+    "gold": [
+      {
+        "start": 4,
+        "end": 17,
+        "type": "UPI",
+        "value": "fictional@ybl"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E13",
+    "group": "name",
+    "text": "Name: Aarav Mehta",
+    "gold": [
+      {
+        "start": 6,
+        "end": 17,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E14",
+    "group": "name",
+    "text": "Dr. Kavya Rao recommends review.",
+    "gold": [
+      {
+        "start": 0,
+        "end": 13,
+        "type": "PERSON",
+        "value": "Dr. Kavya Rao"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E15",
+    "group": "name",
+    "text": "श्री अरुण पाटील",
+    "gold": [
+      {
+        "start": 0,
+        "end": 15,
+        "type": "PERSON",
+        "value": "श्री अरुण पाटील"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E16",
+    "group": "name",
+    "text": "नाव: अरुण पाटील",
+    "gold": [
+      {
+        "start": 5,
+        "end": 15,
+        "type": "PERSON",
+        "value": "अरुण पाटील"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E17",
+    "group": "name",
+    "text": "नाम: अनिल शर्मा",
+    "gold": [
+      {
+        "start": 5,
+        "end": 15,
+        "type": "PERSON",
+        "value": "अनिल शर्मा"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E18",
+    "group": "name",
+    "text": "Name: Aarav Mehta\nAarav Mehta returned.",
+    "gold": [
+      {
+        "start": 6,
+        "end": 17,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      },
+      {
+        "start": 18,
+        "end": 29,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E19",
+    "group": "context",
+    "text": "Date: 14/10/2026",
+    "gold": [
+      {
+        "start": 6,
+        "end": 16,
+        "type": "DATE",
+        "value": "14/10/2026"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E20",
+    "group": "context",
+    "text": "Review on 2026-10-14",
+    "gold": [
+      {
+        "start": 10,
+        "end": 20,
+        "type": "DATE",
+        "value": "2026-10-14"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E21",
+    "group": "context",
+    "text": "Age: 42 years",
+    "gold": [
+      {
+        "start": 5,
+        "end": 7,
+        "type": "CONTEXT",
+        "value": "42"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E22",
+    "group": "context",
+    "text": "Address: Flat 12, Example Road, Mumbai",
+    "gold": [
+      {
+        "start": 9,
+        "end": 38,
+        "type": "ADDRESS",
+        "value": "Flat 12, Example Road, Mumbai"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E23",
+    "group": "secret",
+    "text": "password: confidential123",
+    "gold": [
+      {
+        "start": 10,
+        "end": 25,
+        "type": "SECRET",
+        "value": "confidential123"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E24",
+    "group": "secret",
+    "text": "API key: sk-demo_0123456789abcdefghijklmnop",
+    "gold": [
+      {
+        "start": 9,
+        "end": 43,
+        "type": "SECRET",
+        "value": "sk-demo_0123456789abcdefghijklmnop"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E25",
+    "group": "secret",
+    "text": "password: confidential123\nRepeat confidential123",
+    "gold": [
+      {
+        "start": 10,
+        "end": 25,
+        "type": "SECRET",
+        "value": "confidential123"
+      },
+      {
+        "start": 33,
+        "end": 48,
+        "type": "SECRET",
+        "value": "confidential123"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E26",
+    "group": "custom",
+    "text": "Discuss Project Orchid. Project Orchid remains internal.",
+    "gold": [
+      {
+        "start": 8,
+        "end": 22,
+        "type": "CUSTOM",
+        "value": "Project Orchid"
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "type": "CUSTOM",
+        "value": "Project Orchid"
+      }
+    ],
+    "custom": [
+      "Project Orchid"
+    ]
+  },
+  {
+    "id": "E27",
+    "group": "custom",
+    "text": "Contact Aarav Mehta about Project Cedar.",
+    "gold": [
+      {
+        "start": 8,
+        "end": 19,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      },
+      {
+        "start": 26,
+        "end": 39,
+        "type": "CUSTOM",
+        "value": "Project Cedar"
+      }
+    ],
+    "custom": [
+      "Aarav Mehta",
+      "Project Cedar"
+    ]
+  },
+  {
+    "id": "E28",
+    "group": "challenge",
+    "text": "Aarav Mehta submitted the form.",
+    "gold": [
+      {
+        "start": 0,
+        "end": 11,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E29",
+    "group": "challenge",
+    "text": "Contact KAVYA RAO for approval.",
+    "gold": [
+      {
+        "start": 8,
+        "end": 17,
+        "type": "PERSON",
+        "value": "KAVYA RAO"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E30",
+    "group": "challenge",
+    "text": "Phone: 98765.43210",
+    "gold": [
+      {
+        "start": 7,
+        "end": 18,
+        "type": "PHONE",
+        "value": "98765.43210"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E31",
+    "group": "challenge",
+    "text": "Secret value opaqueTokenXYZ appears without a known label.",
+    "gold": [
+      {
+        "start": 13,
+        "end": 27,
+        "type": "SECRET",
+        "value": "opaqueTokenXYZ"
+      }
+    ],
+    "custom": []
+  },
+  {
+    "id": "E32",
+    "group": "negative",
+    "text": "The public notice discusses a meeting and has no private fields.",
+    "gold": [],
+    "custom": []
+  },
+  {
+    "id": "E33",
+    "group": "negative",
+    "text": "The sum of 12 and 15 is 27.",
+    "gold": [],
+    "custom": []
+  },
+  {
+    "id": "E34",
+    "group": "mixed",
+    "text": "Name: Aarav Mehta\nEmail: aarav@example.test\nDate: 14/10/2026\nAge: 42 years",
+    "gold": [
+      {
+        "start": 6,
+        "end": 17,
+        "type": "PERSON",
+        "value": "Aarav Mehta"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "type": "EMAIL",
+        "value": "aarav@example.test"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "type": "DATE",
+        "value": "14/10/2026"
+      },
+      {
+        "start": 66,
+        "end": 68,
+        "type": "CONTEXT",
+        "value": "42"
+      }
+    ],
+    "custom": []
+  }
+]

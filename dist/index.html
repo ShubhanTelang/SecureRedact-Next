@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Securely redact English, Hindi and Marathi information from typed PDFs, scanned PDFs and images with adaptive domain vocabularies." />
+  <title>SecureRedact Next · Privacy workspace</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="polish.css" />
+  <link rel="stylesheet" href="next.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SecureRedact home">
+      <span class="brand-mark" aria-hidden="true">SR</span>
+      <span>SecureRedact <b class="next-tag">NEXT</b></span>
+    </a>
+    <div class="privacy-pill"><span></span> Files stay in this browser</div>
+  </header>
+
+  <nav class="workspace-nav" aria-label="Workspace"><button class="nav-tab active" data-view="documents" aria-pressed="true">01 <span>Document studio</span></button><button class="nav-tab" data-view="gateway" aria-pressed="false">02 <span>AI Privacy Gateway</span><b>NEW</b></button><span class="nav-caption">YOUR DATA. YOUR BOUNDARY.</span></nav>
+  <main>
+  <div id="documentsView">
+    <section class="workspace-head">
+      <div>
+        <p class="eyebrow">DOCUMENT STUDIO / LOCAL WORKSPACE</p>
+        <h1>Share the document.<br><span class="accent-text">Keep the confidence.</span></h1>
+        <p>A focused workspace to detect, review and remove sensitive information—with verification built into every export.</p>
+      </div>
+      <div class="stepper" aria-label="Progress">
+        <div class="step active" data-step="1"><span>1</span><small>Upload</small></div>
+        <i></i>
+        <div class="step" data-step="2"><span>2</span><small>Review</small></div>
+        <i></i>
+        <div class="step" data-step="3"><span>3</span><small>Export</small></div>
+      </div>
+    </section>
+
+    <div class="capability-row"><div><span>01 / DETECT</span><strong>Context-aware review</strong><small>Seven domain vocabularies</small></div><div><span>02 / PROTECT</span><strong>Precise redaction</strong><small>Text, scans & manual regions</small></div><div><span>03 / VERIFY</span><strong>Check the result</strong><small>Six automated export checks</small></div></div>
+    <section id="uploadPanel" class="upload-panel">
+      <label id="dropZone" class="drop-zone" for="fileInput" tabindex="0" role="button" aria-label="Choose a document to redact">
+        <input id="fileInput" type="file" accept="application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/png,image/jpeg,image/webp,image/bmp,.pdf,.txt,.docx,.png,.jpg,.jpeg,.webp,.bmp" />
+        <span class="upload-icon" aria-hidden="true">↥</span>
+        <strong>Bring your document into focus</strong>
+        <span>Typed PDF, scanned PDF or image · Word and TXT also supported · maximum 25 MB</span>
+        <em>English · हिन्दी · मराठी</em>
+      </label>
+      <aside class="local-note">
+        <span class="note-kicker">THE PRIVACY PRINCIPLE</span><strong>Your files.<br>Your browser.</strong>
+        <p>Review multilingual documents locally. Use the AI Privacy Gateway when you need useful text with identities replaced.</p>
+      </aside>
+    </section>
+
+    <section id="reviewPanel" class="review-layout hidden" aria-live="polite">
+      <aside class="control-panel">
+        <div class="file-card">
+          <div class="file-icon">PDF</div>
+          <div><strong id="fileName">Document.pdf</strong><span id="fileMeta">—</span></div>
+          <button id="changeFile" class="icon-button" title="Choose another file">×</button>
+        </div>
+
+        <div class="security-strip">
+          <span class="shield" aria-hidden="true">✓</span>
+          <div><strong>Private processing</strong><small>No document upload or cloud storage</small></div>
+        </div>
+
+        <div id="ocrCard" class="ocr-card hidden">
+          <div class="ocr-heading"><strong>OCR analysis</strong><b id="ocrPercent">0%</b></div>
+          <div class="ocr-track"><i id="ocrBar"></i></div>
+          <small id="ocrMessage">Preparing English, Hindi and Marathi recognition…</small>
+        </div>
+
+        <div id="qualityCard" class="quality-card hidden">
+          <div class="quality-heading"><strong>Image enhancement</strong><b id="qualityBadge">AUTO</b></div>
+          <small id="qualityMessage">Checking resolution and contrast…</small>
+        </div>
+
+        <div class="panel-section domain-section">
+          <div class="section-title"><span>Document domain</span><b id="domainBadge">ANALYSING</b></div>
+          <p class="muted">SecureRedact reads the recognised text locally and suggests relevant vocabularies. Select more than one when a document crosses domains.</p>
+          <div id="domainList" class="domain-list"></div>
+          <small id="domainMessage" class="domain-message">Domain suggestions appear after text recognition.</small>
+        </div>
+
+        <div id="riskCard" class="risk-card">
+          <div class="risk-heading"><strong>VerifyLoop risk analysis</strong><b id="riskScore">—</b></div>
+          <div class="risk-meter"><i id="riskBar"></i></div>
+          <small id="riskMessage">Contextual identifiers and OCR uncertainty will be assessed locally.</small>
+        </div>
+
+        <div class="panel-section">
+          <div class="section-title"><span>Detected information</span><b id="detectedCount">0</b></div>
+          <p class="muted">Suggested by multilingual patterns and OCR. Always review every item, especially handwriting.</p>
+          <div id="entityList" class="entity-list"></div>
+        </div>
+
+        <div class="panel-section manual-box">
+          <label for="manualTerm">Select an exact word or phrase</label>
+          <div class="inline-input"><input id="manualTerm" placeholder="e.g. Shubhan Telang" autocomplete="off" /><button id="addTerm">Select</button></div>
+          <label class="match-option"><input id="matchCase" type="checkbox" /> Match uppercase/lowercase exactly</label>
+          <small id="termHelp">Whole-token matching is used: “Shubhan” will not match “Shubhangi”. Emails, links, dates and connected numbers stay together.</small>
+          <div id="manualTerms" class="manual-terms" aria-live="polite"></div>
+          <small>You can also click one exact token directly on the preview.</small>
+          <button id="drawMode" class="draw-button" type="button">＋ Draw a redaction box</button>
+          <small>Use this for handwriting or text that OCR does not recognise.</small>
+        </div>
+
+        <div class="panel-actions">
+          <button id="clearAll" class="button secondary">Clear selections</button>
+          <button id="redactButton" class="button primary">Redact &amp; export PDF</button>
+        </div>
+      </aside>
+
+      <section class="preview-panel">
+        <div class="preview-toolbar">
+          <div class="review-brand"><span class="brand-mark" aria-hidden="true">SR</span><div><strong>SecureRedact · Review document</strong><span id="selectionSummary">Click any word to redact it</span></div></div>
+          <div class="legend"><span class="auto-dot"></span>Suggested <span class="manual-dot"></span>Manual</div>
+        </div>
+        <div id="documentViewport" class="document-viewport">
+          <div id="loadingState" class="loading hidden"><span></span><b id="loadingMessage">Analysing document…</b></div>
+          <div id="pages" class="pages"></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="exportPanel" class="export-card hidden">
+      <a class="export-brand brand" href="#" aria-label="SecureRedact home"><span class="brand-mark" aria-hidden="true">SR</span><span>SecureRedact</span></a>
+      <div class="success-icon">✓</div>
+      <p class="eyebrow">EXPORT CHECK COMPLETE</p>
+      <h2>Your redacted copy is ready</h2>
+      <p id="exportSummary">Selected content was permanently removed while unaffected PDF text remains selectable.</p>
+      <div class="verification-row">
+        <span>✓ Selected objects removed</span><span>✓ Original page layout retained</span><span>✓ Unaffected text stays searchable</span>
+      </div>
+      <section id="verifyResult" class="verify-result" aria-live="polite">
+        <div class="verify-result-head"><span id="verifyIcon">…</span><div><strong id="verifyTitle">Running independent VerifyLoop checks</strong><small id="verifySubtitle">Testing the exported file for residual leakage…</small></div><b id="safetyScore">—</b></div>
+        <div id="verifyChecks" class="verify-checks"></div>
+      </section>
+      <div class="export-actions">
+        <button id="downloadButton" class="button primary">Download redacted PDF</button>
+        <button id="auditButton" class="button secondary">Download audit certificate</button>
+        <button id="continueButton" class="button secondary">Continue editing this file</button>
+        <button id="startAgain" class="button secondary">Redact another file</button>
+      </div>
+      <details><summary>What “permanent” means here</summary><p>For uploaded PDFs, SecureRedact applies true PDF redactions: selected text and image pixels are removed from the page content, not hidden beneath an annotation. Unaffected text remains searchable and copyable. Documents converted from Word, text, or images use a newly generated PDF. Always inspect the result before sharing.</p></details>
+    </section>
+  </div>
+  <section id="gatewayView" class="hidden" aria-labelledby="gatewayTitle">
+    <div class="gateway-heading"><div><p class="eyebrow">AI PRIVACY GATEWAY / LOCAL PSEUDONYMIZATION</p><h1 id="gatewayTitle">Useful context.<br><span class="accent-text">Private identities.</span></h1><p>Replace sensitive details before using an AI tool. Restore identities in its response, privately in this browser.</p></div><div class="gateway-badge"><span>↗</span><strong>A boundary before AI</strong><small>No API key · No model calls</small></div></div>
+    <div class="gateway-flow"><span><b>1</b> Prepare text</span><i>→</i><span><b>2</b> Replace identifiers</span><i>→</i><span><b>3</b> Review & copy</span><i>→</i><span><b>4</b> Restore locally</span></div>
+    <div class="gateway-grid">
+      <div class="gateway-main">
+        <article class="g-card">
+          <div class="g-card-head"><div><span class="mini-label">INPUT / PRIVATE</span><h2>What are you working with?</h2></div><button id="loadDemo" class="button secondary">Try a fictional example</button></div>
+          <div class="input-tools"><button id="importDocument" class="text-button">↳ Use open document text</button><span id="inputCount">0 characters</span></div>
+          <label class="sr-only" for="promptInput">Private source text</label><textarea id="promptInput" class="prompt-text" spellcheck="false" placeholder="Paste an email, case note or prompt here. Your text stays in this browser. Names without a title or field label may need a custom protected phrase."></textarea>
+          <div class="g-card-footer"><span>Pattern-based detection · Human review required</span><button id="protectPrompt" class="button primary">Protect this text →</button></div>
+        </article>
+        <article class="g-card output-card">
+          <div class="g-card-head"><div><span class="mini-label">OUTPUT / PSEUDONYMIZED TEXT</span><h2>Ready for your review</h2></div><span id="gateStatus" class="status-tag" role="status">AWAITING TEXT</span></div>
+          <label class="sr-only" for="safeOutput">Protected output</label><textarea id="safeOutput" class="prompt-text" readonly placeholder="Your protected text will appear here. Repeated exact values receive the same placeholder."></textarea>
+          <div id="gateWarnings" class="gate-warnings" aria-live="polite"></div>
+          <div class="g-card-footer"><span id="outputSummary">Nothing leaves this workspace automatically.</span><div><button id="downloadPrompt" class="button secondary" disabled>Download TXT</button> <button id="copyPrompt" class="button primary" disabled>Copy protected text</button></div></div>
+        </article>
+        <article class="g-card restore-card">
+          <div class="g-card-head"><div><span class="mini-label">RETURN PATH / YOUR BROWSER ONLY</span><h2>Bring the identities back</h2></div><span class="subtle-pill">Optional</span></div>
+          <p class="card-help">Paste an AI response containing the exact placeholders. Restore it using the current session or an imported vault. Credentials are never restored.</p>
+          <label class="sr-only" for="responseInput">AI response to restore</label><textarea id="responseInput" spellcheck="false" placeholder="Paste the response from your AI tool here…"></textarea>
+          <button id="restoreResponse" class="button secondary">Restore response locally</button>
+          <label class="sr-only" for="restoredOutput">Restored private response</label><textarea id="restoredOutput" readonly placeholder="The restored response is private. Keep it within your trusted workflow."></textarea>
+          <div class="g-card-footer"><span>Exact placeholders only; altered tokens remain unchanged.</span><button id="copyRestored" class="text-button" disabled>Copy private response</button></div>
+        </article>
+      </div>
+      <aside class="gateway-sidebar">
+        <article class="g-card policy-card"><span class="mini-label">PROTECTION POLICY</span><h2>Choose your boundary</h2><label class="policy-option"><input type="radio" name="policy" value="strict" checked><span><strong>Strict privacy</strong><small>Identifiers + dates, addresses and ages</small></span><b>DEFAULT</b></label><label class="policy-option"><input type="radio" name="policy" value="balanced"><span><strong>Preserve more context</strong><small>Direct identifiers and credentials</small></span></label><p class="card-help">The strict residual scan blocks copying if it still detects protected patterns. Switch to Strict privacy or add a custom phrase to resolve a block.</p><label class="field-label" for="customPhrases">Also protect these exact phrases</label><textarea id="customPhrases" placeholder="One phrase per line, e.g.
+Aarav Mehta
+Project Orchid" spellcheck="false"></textarea><small>Case-sensitive literal matching. Include bare names, locations and confidential terms.</small></article>
+        <article class="g-card"><span class="mini-label">SESSION INSIGHTS</span><div class="metric-grid"><div><b id="protectedCount">—</b><span>Replacements</span></div><div><b id="retainedCount">—</b><span>Source chars retained</span></div></div><div id="findingList" class="finding-list"><p class="card-help">Run protection to see category counts. No sensitive values are included in the downloadable report.</p></div><button id="downloadReport" class="button secondary full" disabled>Download privacy report</button><small>Counts are heuristic indicators, not an anonymity or compliance score.</small></article>
+        <article class="g-card vault-card"><span class="mini-label">ENCRYPTED MAPPING VAULT</span><h2>Continue another day</h2><p class="card-help">Save the identity mappings with a passphrase. Keep the vault and passphrase separate from the text you send to AI.</p><label class="field-label" for="vaultPassword">Vault passphrase</label><input id="vaultPassword" type="password" minlength="12" autocomplete="new-password" placeholder="At least 12 characters"><div class="vault-actions"><button id="saveVault" class="button secondary" disabled>Save vault</button><button id="openVault" class="button secondary">Open vault</button></div><input id="vaultFile" type="file" accept="application/json,.json" hidden><small>AES-256-GCM · PBKDF2-SHA256<br>Mappings stay in memory until you clear the session or close the tab. Lost passphrases cannot be recovered.</small></article>
+        <button id="clearSession" class="clear-session">Clear gateway session & mappings</button>
+        <p class="boundary-note">Pseudonymized text can still reveal identity through context. This is a local preparation tool, not a connection to an AI provider or a guarantee of anonymity. External libraries and OCR models require internet access.</p>
+      </aside>
+    </div>
+  </section>
+  <footer class="workspace-footer"><span>SECUREREDACT NEXT</span><span>Local processing. Deliberate sharing.</span><span>Document studio + AI Privacy Gateway</span></footer>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4.1.4/dist/tesseract.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
+  <script src="domain-intelligence.js"></script>
+  <script src="verify-loop.js"></script>
+  <script type="module" src="pdf-redactor.js"></script>
+  <script src="app.js"></script>
+  <script src="privacy-engine.js"></script>
+  <script src="gateway.js"></script>
+</body>
+</html>

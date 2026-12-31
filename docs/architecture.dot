@@ -1,0 +1,28 @@
+digraph SecureRedact {
+ graph [bgcolor="#ffffff",rankdir=TB,splines=ortho,pad=0.22,nodesep=0.40,ranksep=0.36,dpi=160,fontname="DejaVu Sans",label="SecureRedact Next | Two local privacy workflows",labelloc=t,fontsize=20,fontcolor="#153d34"];
+ node [shape=box,style="rounded,filled",fillcolor="#edf5ef",color="#adc7b5",penwidth=1.4,fontname="DejaVu Sans",fontsize=12,fontcolor="#153d34",margin="0.23,0.13"];
+ edge [color="#729589",arrowsize=0.65,penwidth=1.5];
+ a [label="DOCUMENT STUDIO\nPDF, image, DOCX or TXT",fillcolor="#dcebe2"];
+ b [label="Extract text / multilingual OCR\nDomain vocabulary suggestions"];
+ c [label="Review supported identifiers\nSelect terms or manual regions"];
+ d [label="MuPDF object redaction or\nraster-converted PDF output"];
+ e [label="VerifyLoop: six scoped checks\nHuman review + SHA-256 audit"];
+ f [label="Redacted PDF + audit report",fillcolor="#c8e3d3"];
+ g [label="AI PRIVACY GATEWAY\nPaste / import recognized text",fillcolor="#dcebe2"];
+ h [label="Rule-based detection\nStrict / balanced + custom phrases"];
+ i [label="Pseudonymize with session tokens\nCredentials excluded from mappings"];
+ j [label="Residual scan\nReview or block copy/download"];
+ k [label="Manually share pseudonymized text\nwith external AI (optional)",fillcolor="#fff0d8",color="#d4bf94"];
+ l [label="Paste returned text\nRestore exact placeholders locally",fillcolor="#c8e3d3"];
+ m [label="Optional encrypted vault\nAES-256-GCM + PBKDF2-SHA256",fillcolor="#eff0d9",color="#c6ca9b"];
+ a->b->c->d->e->f;
+ g->h->i->j->k->l;
+ i->m [constraint=false,style=dashed];
+ m->l [constraint=false,style=dashed];
+ {rank=same;a;g}
+ {rank=same;b;h}
+ {rank=same;c;i;m}
+ {rank=same;d;j}
+ {rank=same;e;k}
+ {rank=same;f;l}
+}

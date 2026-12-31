@@ -1,0 +1,22 @@
+✔ consistent replacements, exact restoration and secret exclusion (23.954505ms)
+✔ strict policy protects Indian IDs, numbers, dates, age and address (1.395674ms)
+✔ balanced policy is blocked if dates remain (0.585546ms)
+✔ custom literal phrases, Devanagari digits and Unicode names (13.729509ms)
+✔ overlapping credentials never enter the vault (0.771431ms)
+✔ restoration is a single pass and leaves unknown tokens unchanged (0.274456ms)
+✔ encrypted vault round trip, wrong-password and tamper rejection (396.851349ms)
+✔ empty input and size limits (2.841413ms)
+✔ potential embedded instruction is flagged without a safety claim (2.469012ms)
+✔ plain text and case-sensitive custom terms remain literal (0.961082ms)
+✔ repeated bare secrets and labelled names are replaced throughout (1.537785ms)
+✔ Hindi and Marathi labelled names are protected (1.267966ms)
+✔ image-only page requires human review instead of passing an empty extraction (45.843473ms)
+✔ extractable text receives six scoped automated checks (11.264082ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 943.756631

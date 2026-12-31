@@ -1,0 +1,28 @@
+# Developer tooling; dist/ is the actual static website source and is tracked.
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+playwright-report/
+test-results/
+*.zip
+
+# Local/private material should not enter Git. Keep exports outside this repo.
+private/
+uploads/
+exports/
+vaults/
+downloads/
+*.vault.json
+secureredact-vault*.json
+private-mapping-vault*.json
+protected-prompt*.txt
+privacy-report*.json
+*_REDACTED.pdf
+*_VERIFYLOOP_CERTIFICATE.pdf

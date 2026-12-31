@@ -1,0 +1,1 @@
+PASS: original MuPDF export removes selected email/text, retains unselected searchable text and clears author metadata.

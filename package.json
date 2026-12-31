@@ -1,0 +1,17 @@
+{
+  "name": "secureredact-next",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Local document redaction and AI-workflow pseudonymization",
+  "scripts": {
+    "test": "node --test tests/privacy-engine.test.cjs tests/verify-loop.test.cjs",
+    "test:ui": "node tests/ui-smoke.cjs",
+    "test:pdf": "node tests/pdf-export.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.14"
+  }
+}

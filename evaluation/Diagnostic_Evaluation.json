@@ -1,0 +1,1256 @@
+{
+  "design": "Authored synthetic diagnostic corpus; exact-span, type-agnostic matching; no tuning or independent holdout claim; values fictional",
+  "summary": [
+    {
+      "mode": "minimal-baseline",
+      "documents": 34,
+      "goldSpans": 40,
+      "tp": 8,
+      "fp": 0,
+      "fn": 32,
+      "precision": 1,
+      "recall": 0.2,
+      "f1": 0.33333333333333337,
+      "documentsWithLiteralLeak": 26,
+      "blockedDocuments": 0,
+      "leakingButNotBlocked": null
+    },
+    {
+      "mode": "balanced",
+      "documents": 34,
+      "goldSpans": 40,
+      "tp": 30,
+      "fp": 0,
+      "fn": 10,
+      "precision": 1,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "documentsWithLiteralLeak": 9,
+      "blockedDocuments": 5,
+      "leakingButNotBlocked": 4
+    },
+    {
+      "mode": "strict",
+      "documents": 34,
+      "goldSpans": 40,
+      "tp": 36,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1,
+      "recall": 0.9,
+      "f1": 0.9473684210526316,
+      "documentsWithLiteralLeak": 4,
+      "blockedDocuments": 0,
+      "leakingButNotBlocked": 4
+    }
+  ],
+  "detail": [
+    {
+      "id": "E01",
+      "group": "email",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E02",
+      "group": "email",
+      "mode": "minimal-baseline",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 2
+    },
+    {
+      "id": "E03",
+      "group": "phone",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E04",
+      "group": "phone",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E05",
+      "group": "phone",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PHONE"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E06",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E07",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E08",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "AADHAAR"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E09",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "ACCOUNT"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E10",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "ACCOUNT"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E11",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "ACCOUNT"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E12",
+      "group": "id",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "UPI"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E13",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E14",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E15",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E16",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E17",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E18",
+      "group": "name",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "leakingValues": [
+        "PERSON",
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E19",
+      "group": "context",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "DATE"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E20",
+      "group": "context",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "DATE"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E21",
+      "group": "context",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "CONTEXT"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E22",
+      "group": "context",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "ADDRESS"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E23",
+      "group": "secret",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "SECRET"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E24",
+      "group": "secret",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "SECRET"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E25",
+      "group": "secret",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "leakingValues": [
+        "SECRET",
+        "SECRET"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E26",
+      "group": "custom",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "leakingValues": [
+        "CUSTOM",
+        "CUSTOM"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E27",
+      "group": "custom",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "leakingValues": [
+        "PERSON",
+        "CUSTOM"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E28",
+      "group": "challenge",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E29",
+      "group": "challenge",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E30",
+      "group": "challenge",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PHONE"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E31",
+      "group": "challenge",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "SECRET"
+      ],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E32",
+      "group": "negative",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E33",
+      "group": "negative",
+      "mode": "minimal-baseline",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": null,
+      "replacements": 0
+    },
+    {
+      "id": "E34",
+      "group": "mixed",
+      "mode": "minimal-baseline",
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "leakingValues": [
+        "PERSON",
+        "DATE",
+        "CONTEXT"
+      ],
+      "blocked": null,
+      "replacements": 1
+    },
+    {
+      "id": "E01",
+      "group": "email",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E02",
+      "group": "email",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E03",
+      "group": "phone",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E04",
+      "group": "phone",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E05",
+      "group": "phone",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E06",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E07",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E08",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E09",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E10",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E11",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E12",
+      "group": "id",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E13",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E14",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E15",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E16",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E17",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E18",
+      "group": "name",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E19",
+      "group": "context",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "DATE"
+      ],
+      "blocked": true,
+      "replacements": 0
+    },
+    {
+      "id": "E20",
+      "group": "context",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "DATE"
+      ],
+      "blocked": true,
+      "replacements": 0
+    },
+    {
+      "id": "E21",
+      "group": "context",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "CONTEXT"
+      ],
+      "blocked": true,
+      "replacements": 0
+    },
+    {
+      "id": "E22",
+      "group": "context",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "ADDRESS"
+      ],
+      "blocked": true,
+      "replacements": 0
+    },
+    {
+      "id": "E23",
+      "group": "secret",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E24",
+      "group": "secret",
+      "mode": "balanced",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E25",
+      "group": "secret",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E26",
+      "group": "custom",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E27",
+      "group": "custom",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E28",
+      "group": "challenge",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E29",
+      "group": "challenge",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E30",
+      "group": "challenge",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PHONE"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E31",
+      "group": "challenge",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "SECRET"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E32",
+      "group": "negative",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E33",
+      "group": "negative",
+      "mode": "balanced",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E34",
+      "group": "mixed",
+      "mode": "balanced",
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "leakingValues": [
+        "DATE",
+        "CONTEXT"
+      ],
+      "blocked": true,
+      "replacements": 2
+    },
+    {
+      "id": "E01",
+      "group": "email",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E02",
+      "group": "email",
+      "mode": "strict",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E03",
+      "group": "phone",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E04",
+      "group": "phone",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E05",
+      "group": "phone",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E06",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E07",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E08",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E09",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E10",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E11",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E12",
+      "group": "id",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E13",
+      "group": "name",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E14",
+      "group": "name",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E15",
+      "group": "name",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E16",
+      "group": "name",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E17",
+      "group": "name",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E18",
+      "group": "name",
+      "mode": "strict",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E19",
+      "group": "context",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E20",
+      "group": "context",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E21",
+      "group": "context",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E22",
+      "group": "context",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E23",
+      "group": "secret",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E24",
+      "group": "secret",
+      "mode": "strict",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 1
+    },
+    {
+      "id": "E25",
+      "group": "secret",
+      "mode": "strict",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E26",
+      "group": "custom",
+      "mode": "strict",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E27",
+      "group": "custom",
+      "mode": "strict",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 2
+    },
+    {
+      "id": "E28",
+      "group": "challenge",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E29",
+      "group": "challenge",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PERSON"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E30",
+      "group": "challenge",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "PHONE"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E31",
+      "group": "challenge",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "leakingValues": [
+        "SECRET"
+      ],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E32",
+      "group": "negative",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E33",
+      "group": "negative",
+      "mode": "strict",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 0
+    },
+    {
+      "id": "E34",
+      "group": "mixed",
+      "mode": "strict",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leakingValues": [],
+      "blocked": false,
+      "replacements": 4
+    }
+  ]
+}

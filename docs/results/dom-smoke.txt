@@ -1,0 +1,1 @@
+PASS: application initialization without CDN dependencies; tabs; demo; strict gate; consistent redaction; restoration; stale-result invalidation; balanced blocking; session clearing; empty document import guard.

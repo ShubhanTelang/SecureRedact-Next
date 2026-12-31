@@ -1,0 +1,13 @@
+FICTIONAL DEMO — NOT A REAL PATIENT
+Name: Aarav Mehta
+Email: aarav.mehta@example.test
+Phone: +91 98765 43210
+PAN: ABCDE1234F
+Patient ID: PT-49281
+Date: 14/10/2026
+Address: Flat 12, Example Road, Mumbai
+Age: 42 years
+Dr. Kavya Rao recommends a follow-up hearing assessment.
+Contact aarav.mehta@example.test to arrange it.
+API key: sk-demo_0123456789abcdefghijklmnop
+Please draft a short follow-up message.
